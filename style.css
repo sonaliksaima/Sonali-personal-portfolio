@@ -21,3 +21,38 @@
     border-radius: 5px;
     font-size: 30px;
 }
+.hightlights{
+    display: flex;
+    gap: 15px;
+    padding-top: 50px;
+}
+.hero{
+    display:flex ;
+    justify-content: space-between;
+    align-content: center;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+.hero-content{
+    padding-top: 200px;
+    padding-left: 100px;
+}
+.hello{
+    font-size: 70px;
+}
+.parasize{
+    font-size: 30px;
+}
+.p1{
+    font-size: 30px;
+}
+.hightlights div{
+    background-color: #EDD8FF80;
+    border-radius: 5px;
+    text-align: center;
+    padding-top: 5px;
+    padding: 5px 5px;
+}
+.h1{
+    font-size: 50px;
+}
